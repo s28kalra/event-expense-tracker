@@ -1,6 +1,6 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-[Demo Video] (https://drive.google.com/file/d/1yrLDC2ijcBadK1gOpXFKB_q9n7VvZTBz/view?usp=drive_link)
+[Demo Video](https://drive.google.com/file/d/1yrLDC2ijcBadK1gOpXFKB_q9n7VvZTBz/view?usp=drive_link)
 
 ## Getting Started (Windows)
 
