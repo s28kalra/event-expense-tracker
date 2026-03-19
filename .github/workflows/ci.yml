@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [dev, test, main]
+    branches: [master]
   pull_request:
-    branches: [dev, test, main]
+    branches: [master]
 
 env:
   DATABASE_URL: ${{ secrets.DATABASE_URL }}
